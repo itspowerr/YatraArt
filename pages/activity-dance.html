@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YatraArts | Dance</title>
+    <link rel="icon" type="image/png" href="../logo/YatraArts_logo.png">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <a href="../index.html">
+                    <img src="../logo/YatraArts_logo.png" alt="YatraArts Logo">
+                    YatraArts
+                </a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="../index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About Us</a></li>
+                <li><a href="activities.html" class="nav-link active">Activities</a></li>
+                <li><a href="events.html" class="nav-link">Events</a></li>
+                <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="page-header section"
+        style="background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://source.unsplash.com/random/1920x600/?dance'); background-size: cover; background-position: center;">
+        <div class="container text-center">
+            <h1>Dance & Rhythm</h1>
+            <p class="lead">Express through movement.</p>
+        </div>
+    </header>
+
+    <section class="section">
+        <div class="container">
+            <div class="detail-content">
+                <div class="main-info">
+                    <h2>About This Activity</h2>
+                    <p>From Hip-hop to Contemporary, our dance group explores various styles. It's a great workout and a
+                        fun way to express yourself.</p>
+
+                    <h3>Why Join Us?</h3>
+                    <ul class="feature-list">
+                        <li><i class="ri-user-star-line"></i> Learn choreography from pros</li>
+                        <li><i class="ri-music-fill"></i> Perform at university events</li>
+                        <li><i class="ri-team-line"></i> Collaborative group sessions</li>
+                        <li><i class="ri-heart-pulse-line"></i> Improve fitness and flexibility</li>
+                    </ul>
+
+                    <div class="cta-box">
+                        <h3>Ready to dance?</h3>
+                        <a href="contact.html" class="btn">Join the Crew</a>
+                    </div>
+                </div>
+                <div class="sidebar">
+                    <div class="info-card">
+                        <h4>Schedule</h4>
+                        <p>Fridays, 6:00 PM</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>Location</h4>
+                        <p>Studio A</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <!-- Brand & Contact -->
+                <div class="footer-col">
+                    <div class="logo footer-logo">
+                        <a href="../index.html">
+                            <img src="../logo/YatraArts_logo.png" alt="YatraArts Logo">
+                            YatraArts
+                        </a>
+                    </div>
+                    <ul class="contact-list">
+                        <li><i class="ri-map-pin-line"></i> Infomax College, Pokhara</li>
+                        <li><i class="ri-mail-line"></i> info@yatraarts.np</li>
+                        <li><i class="ri-phone-line"></i> +977 980-123-4567</li>
+                    </ul>
+                </div>
+
+                <!-- Navigation (Centered) -->
+                <div class="footer-col footer-links">
+                    <h4>Explore</h4>
+                    <ul class="links-grid">
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="activities.html">Activities</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="team.html">Team</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="testimonials.html">Testimonials</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <!-- Newsletter & Social -->
+                <div class="footer-col newsletter-col">
+                    <h4>Stay Connected</h4>
+                    <p>Join our art & adventure community.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Email address" required>
+                        <button type="submit" class="btn-icon"><i class="ri-arrow-right-line"></i></button>
+                    </form>
+                    <div class="social-links mt-3">
+                        <a href="#"><i class="ri-facebook-fill"></i></a>
+                        <a href="#"><i class="ri-instagram-line"></i></a>
+                        <a href="#"><i class="ri-twitter-x-line"></i></a>
+                        <a href="#"><i class="ri-youtube-line"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year"></span> YatraArts. All rights reserved. | <a href="#">Privacy
+                        Policy</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <style>
+        .page-header {
+            padding: 150px 0 80px;
+        }
+
+        .detail-content {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 60px;
+        }
+
+        .feature-list {
+            list-style: none;
+            margin: 20px 0 40px;
+        }
+
+        .feature-list li {
+            margin-bottom: 10px;
+            padding-left: 0;
+            position: relative;
+            display: flex;
+            align-items: center;
+        }
+
+        .feature-list li::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            color: var(--accent-orange);
+        }
+
+        .feature-list i {
+            color: var(--accent-orange);
+            margin-right: 8px;
+        }
+
+        .page-header {
+            background: linear-gradient(135deg,
+                    #ad1457 0%,
+                    #c2185b 25%,
+                    #e91e63 50%,
+                    #ec407a 75%,
+                    #ab47bc 100%);
+            padding: 120px 0 60px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .page-header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background:
+                radial-gradient(circle at 30% 30%, rgba(171, 71, 188, 0.2) 0%, transparent 50%),
+                radial-gradient(circle at 70% 70%, rgba(236, 64, 122, 0.15) 0%, transparent 50%),
+                radial-gradient(circle at 50% 50%, rgba(255, 255, 255, 0.05) 0%, transparent 60%);
+            pointer-events: none;
+        }
+
+        .page-header::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(180deg, rgba(0, 0, 0, 0.05) 0%, rgba(0, 0, 0, 0.15) 100%);
+            pointer-events: none;
+        }
+
+        .page-header h1,
+        .page-header .lead {
+            position: relative;
+            z-index: 1;
+            text-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+        }
+
+        .info-card {
+            background-color: var(--bg-secondary);
+            padding: 20px;
+            border-radius: var(--radius-sm);
+            margin-bottom: 20px;
+            border-left: 4px solid var(--accent-orange);
+        }
+
+        .info-card h4 {
+            margin-bottom: 5px;
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+            text-transform: uppercase;
+        }
+
+        .info-card p {
+            font-weight: 600;
+            font-size: 1.1rem;
+        }
+
+        @media(max-width: 768px) {
+            .detail-content {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</body>
+
+</html>

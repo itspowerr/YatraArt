@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YatraArts | Where Art Meets Adventure</title>
+    <link rel="icon" type="image/png" href="logo/YatraArts_logo.png">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="logo/YatraArts_logo.png" alt="YatraArts Logo">
+                    YatraArts
+                </a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link active">Home</a></li>
+                <li><a href="pages/about.html" class="nav-link">About Us</a></li>
+                <li><a href="pages/activities.html" class="nav-link">Activities</a></li>
+                <li><a href="pages/events.html" class="nav-link">Events</a></li>
+                <li><a href="pages/gallery.html" class="nav-link">Gallery</a></li>
+                <li><a href="pages/contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with CSS Parallax -->
+    <header class="parallax-hero">
+        <div class="parallax-group">
+            <!-- Layer 1: Deep Background -->
+            <div class="parallax-layer layer-back">
+                <img src="images/main-page-bg.jpg" alt="Adventure Background" class="parallax-bg-img">
+                <div class="bg-overlay"></div>
+            </div>
+
+            <!-- Layer 2: Midground Shapes -->
+            <div class="parallax-layer layer-mid">
+                <div class="bg-shape-2"></div>
+                <div class="bg-shape-3"></div>
+            </div>
+
+            <!-- Layer 3: Foreground Content -->
+            <div class="parallax-layer layer-fore">
+                <div class="container hero-content-wrapper">
+                    <div class="hero-content text-center">
+                        <h1 class="hero-title">Where Art Meets Adventure</h1>
+                        <p class="hero-subtitle">Join the ultimate student community for creative souls and
+                            thrill-seekers.</p>
+                        <div class="hero-buttons">
+                            <a href="pages/membership.html" class="btn">Join the Club</a>
+                            <a href="pages/activities.html" class="btn btn-outline">Explore Activities</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- What We Do Section -->
+    <section class="section what-we-do-section">
+        <div class="container">
+            <h2 class="section-title text-center">What We Do</h2>
+            <p class="section-subtitle text-center">Where creativity meets adventure in perfect harmony</p>
+
+            <div class="activities-showcase">
+                <!-- Art & Creativity -->
+                <a href="pages/activities.html" class="activity-icon-card">
+                    <div class="card-image-circle">
+                        <img src="images/Activity_Card_pic/Activity_Painting.jpg" alt="Painting">
+                    </div>
+                    <h3>Art & Creativity</h3>
+                    <p>Express yourself through painting, drawing, and visual arts</p>
+                    <div class="card-arrow">
+                        <i class="ri-arrow-right-line"></i>
+                    </div>
+                </a>
+
+                <!-- Dance & Movement -->
+                <a href="pages/activities.html" class="activity-icon-card">
+                    <div class="card-image-circle">
+                        <img src="images/Activity_Card_pic/Activity_Dance.jpg" alt="Dance">
+                    </div>
+                    <h3>Dance & Movement</h3>
+                    <p>Move to the rhythm and discover the art of expression</p>
+                    <div class="card-arrow">
+                        <i class="ri-arrow-right-line"></i>
+                    </div>
+                </a>
+
+                <!-- Hiking & Adventure -->
+                <a href="pages/activities.html" class="activity-icon-card">
+                    <div class="card-image-circle">
+                        <img src="images/Activity_Card_pic/Activity_Hiking_Trekking.jpg" alt="Hiking">
+                    </div>
+                    <h3>Hiking & Adventure</h3>
+                    <p>Explore nature's trails and conquer new heights</p>
+                    <div class="card-arrow">
+                        <i class="ri-arrow-right-line"></i>
+                    </div>
+                </a>
+
+                <!-- Photography -->
+                <a href="pages/activities.html" class="activity-icon-card">
+                    <div class="card-image-circle">
+                        <img src="images/Activity_Card_pic/Activity_Photography.jpg" alt="Photography">
+                    </div>
+                    <h3>Photography</h3>
+                    <p>Capture moments and tell stories through the lens</p>
+                    <div class="card-arrow">
+                        <i class="ri-arrow-right-line"></i>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <style>
+        .what-we-do-section {
+            background: linear-gradient(180deg, var(--bg-primary) 0%, var(--bg-secondary) 100%);
+            padding: 80px 0;
+        }
+
+        .section-subtitle {
+            color: var(--text-secondary);
+            font-size: 1.1rem;
+            margin-bottom: 60px;
+            font-weight: 300;
+        }
+
+        .activities-showcase {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .activity-icon-card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 20px;
+            padding: 40px 30px;
+            text-align: center;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            position: relative;
+            overflow: hidden;
+            text-decoration: none;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .activity-icon-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, rgba(255, 107, 53, 0.05) 0%, rgba(41, 160, 177, 0.05) 100%);
+            opacity: 0;
+            transition: opacity 0.4s;
+        }
+
+        .activity-icon-card:hover::before {
+            opacity: 1;
+        }
+
+        .activity-icon-card:hover {
+            transform: translateY(-10px);
+            border-color: rgba(255, 107, 53, 0.3);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+        }
+
+        .icon-circle {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--accent-orange) 0%, var(--accent-orange-hover) 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 25px;
+            transition: all 0.4s;
+            position: relative;
+            z-index: 1;
+        }
+
+        .card-image-circle {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            overflow: hidden;
+            margin-bottom: 25px;
+            transition: all 0.4s;
+            position: relative;
+            z-index: 1;
+            border: 3px solid var(--accent-orange);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        .card-image-circle img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.4s;
+        }
+
+        .activity-icon-card:hover .card-image-circle {
+            transform: scale(1.1);
+            box-shadow: 0 10px 30px rgba(255, 107, 53, 0.5);
+            border-color: var(--accent-orange-hover);
+        }
+
+        .activity-icon-card:hover .card-image-circle img {
+            transform: scale(1.15);
+        }
+
+        .activity-icon-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 12px;
+            color: var(--text-primary);
+            font-weight: 600;
+            position: relative;
+            z-index: 1;
+        }
+
+        .activity-icon-card p {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+            line-height: 1.6;
+            margin-bottom: 20px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .card-arrow {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.05);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-top: auto;
+            transition: all 0.3s;
+            position: relative;
+            z-index: 1;
+        }
+
+        .activity-icon-card:hover .card-arrow {
+            background: var(--accent-orange);
+            transform: translateX(5px);
+        }
+
+        .card-arrow i {
+            color: var(--text-primary);
+            font-size: 1.2rem;
+        }
+
+        @media (max-width: 768px) {
+            .activities-showcase {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+        }
+    </style>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <!-- Brand & Contact -->
+                <div class="footer-col">
+                    <div class="logo footer-logo">
+                        <a href="index.html">
+                            <img src="logo/YatraArts_logo.png" alt="YatraArts Logo">
+                            YatraArts
+                        </a>
+                    </div>
+                    <ul class="contact-list">
+                        <li><i class="ri-map-pin-line"></i> Infomax College, Pokhara</li>
+                        <li><i class="ri-mail-line"></i> info@yatraarts.np</li>
+                        <li><i class="ri-phone-line"></i> +977 980-123-4567</li>
+                    </ul>
+                </div>
+
+                <!-- Navigation (Centered) -->
+                <div class="footer-col footer-links">
+                    <h4>Explore</h4>
+                    <ul class="links-grid">
+                        <li><a href="pages/about.html">About</a></li>
+                        <li><a href="pages/activities.html">Activities</a></li>
+                        <li><a href="pages/events.html">Events</a></li>
+                        <li><a href="pages/gallery.html">Gallery</a></li>
+                        <li><a href="pages/team.html">Team</a></li>
+                        <li><a href="pages/contact.html">Contact</a></li>
+                        <li><a href="pages/testimonials.html">Testimonials</a></li>
+                        <li><a href="pages/faq.html">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <!-- Newsletter & Social -->
+                <div class="footer-col newsletter-col">
+                    <h4>Stay Connected</h4>
+                    <p>Join our art & adventure community.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Email address" required>
+                        <button type="submit" class="btn-icon"><i class="ri-arrow-right-line"></i></button>
+                    </form>
+                    <div class="social-links mt-3">
+                        <a href="#"><i class="ri-facebook-fill"></i></a>
+                        <a href="#"><i class="ri-instagram-line"></i></a>
+                        <a href="#"><i class="ri-twitter-x-line"></i></a>
+                        <a href="#"><i class="ri-youtube-line"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year"></span> YatraArts. All rights reserved. | <a href="#">Privacy
+                        Policy</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <style>
+        /* Homepage specific styles */
+        .hero {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(rgba(15, 15, 17, 0.7), rgba(15, 15, 17, 0.7)), url('https://source.unsplash.com/random/1920x1080/?art,nature');
+            /* Placeholder used safely */
+            background-size: cover;
+            background-position: center;
+            margin-top: -80px;
+            /* Offset navbar */
+            padding-top: 80px;
+        }
+
+        .hero-title {
+            font-size: 4rem;
+            margin-bottom: 20px;
+            background: linear-gradient(to right, #fff, var(--accent-blue-light));
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero-subtitle {
+            font-size: 1.2rem;
+            color: var(--text-secondary);
+            margin-bottom: 40px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+        }
+    </style>
+</body>
+
+</html>

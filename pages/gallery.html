@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YatraArts | Gallery</title>
+    <link rel="icon" type="image/png" href="../logo/YatraArts_logo.png">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <a href="../index.html">
+                    <img src="../logo/YatraArts_logo.png" alt="YatraArts Logo">
+                    YatraArts
+                </a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="../index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About Us</a></li>
+                <li><a href="activities.html" class="nav-link">Activities</a></li>
+                <li><a href="events.html" class="nav-link">Events</a></li>
+                <li><a href="gallery.html" class="nav-link active">Gallery</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-header section">
+        <div class="container text-center">
+            <h1>Our Memories</h1>
+            <p class="lead">Moments captured in time.</p>
+        </div>
+    </header>
+
+    <section class="section">
+        <div class="container">
+            <div class="gallery-filters text-center">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="hiking">Hiking</button>
+                <button class="filter-btn" data-filter="art">Art</button>
+                <button class="filter-btn" data-filter="dance">Dance</button>
+                <button class="filter-btn" data-filter="photography">Photography</button>
+            </div>
+            <div class="gallery-grid">
+                <!-- Hiking & Trekking (7 items) -->
+                <div class="gallery-item" data-category="hiking">
+                    <img src="../images/gallery/Hiking%20&%20trekking/gallery_hiking.jpg" alt="Hiking Group"
+                        class="gallery-img">
+                    <div class="overlay">
+                        <p>Mountain Expedition</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="hiking">
+                    <img src="../images/gallery/Hiking%20&%20trekking/gallery_hiking_1.jpg" alt="Hiking Trail"
+                        class="gallery-img">
+                    <div class="overlay">
+                        <p>Forest Trail</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="hiking">
+                    <img src="../images/gallery/Hiking%20&%20trekking/gallery_trekking.jpg" alt="Trekking"
+                        class="gallery-img">
+                    <div class="overlay">
+                        <p>High Altitude Trek</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="hiking">
+                    <img src="../images/gallery/Hiking%20&%20trekking/gallery_trekking_1.jpg" alt="Trekking View"
+                        class="gallery-img">
+                    <div class="overlay">
+                        <p>Scenic Views</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="hiking">
+                    <img src="../images/gallery/Hiking%20&%20trekking/gallery_trekking_2.jpg" alt="Trekking Camp"
+                        class="gallery-img">
+                    <div class="overlay">
+                        <p>Base Camp</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="hiking">
+                    <img src="../images/gallery/Hiking%20&%20trekking/gallery_camping.jpg" alt="Camping"
+                        class="gallery-img">
+                    <div class="overlay">
+                        <p>Night Camping</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="hiking">
+                    <img src="../images/gallery/Hiking%20&%20trekking/gallery_camping_1.jpg" alt="Bonfire"
+                        class="gallery-img">
+                    <div class="overlay">
+                        <p>Bonfire Night</p>
+                    </div>
+                </div>
+
+                <!-- Art (8 items) -->
+                <div class="gallery-item" data-category="art">
+                    <img src="../images/gallery/art/gallery_art.jpg" alt="Art Workshop" class="gallery-img">
+                    <div class="overlay">
+                        <p>Art Workshop</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="art">
+                    <img src="../images/gallery/art/gallery_art_1.jpg" alt="Painting" class="gallery-img">
+                    <div class="overlay">
+                        <p>Creative Session</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="art">
+                    <img src="../images/gallery/art/gallery_art_2.jpg" alt="Sketching" class="gallery-img">
+                    <div class="overlay">
+                        <p>Sketching</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="art">
+                    <img src="../images/gallery/art/gallery_art_3.jpg" alt="Art Piece" class="gallery-img">
+                    <div class="overlay">
+                        <p>Student Art</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="art">
+                    <img src="../images/gallery/art/gallery_art_4.jpg" alt="Exhibition" class="gallery-img">
+                    <div class="overlay">
+                        <p>Art Exhibition</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="art">
+                    <img src="../images/gallery/art/gallery_art_5.jpg" alt="Gallery" class="gallery-img">
+                    <div class="overlay">
+                        <p>Gallery Walk</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="art">
+                    <img src="../images/gallery/art/gallery_art_6.jpg" alt="Portrait" class="gallery-img">
+                    <div class="overlay">
+                        <p>Portraits</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="art">
+                    <img src="../images/gallery/art/gallery_art_7.jpg" alt="Abstract" class="gallery-img">
+                    <div class="overlay">
+                        <p>Abstract Art</p>
+                    </div>
+                </div>
+
+                <!-- Dance (7 items) -->
+                <div class="gallery-item" data-category="dance">
+                    <img src="../images/gallery/dance/gallery_dance.jpg" alt="Dance Performance" class="gallery-img">
+                    <div class="overlay">
+                        <p>Stage Performance</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="dance">
+                    <img src="../images/gallery/dance/gallery_dance_1.jpg" alt="Cultural Dance" class="gallery-img">
+                    <div class="overlay">
+                        <p>Cultural Dance</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="dance">
+                    <img src="../images/gallery/dance/gallery_dance_2.jpg" alt="Group Dance" class="gallery-img">
+                    <div class="overlay">
+                        <p>Group Sync</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="dance">
+                    <img src="../images/gallery/dance/gallery_dance_3.jpg" alt="Solo Dance" class="gallery-img">
+                    <div class="overlay">
+                        <p>Solo Performance</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="dance">
+                    <img src="../images/gallery/dance/gallery_dance_4.jpg" alt="Practice" class="gallery-img">
+                    <div class="overlay">
+                        <p>Rehearsal</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="dance">
+                    <img src="../images/gallery/dance/gallery_dance_5.jpg" alt="Showcase" class="gallery-img">
+                    <div class="overlay">
+                        <p>Annual Showcase</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="dance">
+                    <img src="../images/gallery/dance/gallery_dance_6.jpg" alt="Freestyle" class="gallery-img">
+                    <div class="overlay">
+                        <p>Freestyle</p>
+                    </div>
+                </div>
+
+                <!-- Photography (All Items) -->
+                <div class="gallery-item" data-category="photography">
+                    <img src="../images/gallery/photography/gallery_photo.jpg" alt="Photography" class="gallery-img">
+                    <div class="overlay">
+                        <p>Capture</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="photography">
+                    <img src="../images/gallery/photography/gallery_photo_1.jpg" alt="Photography" class="gallery-img">
+                    <div class="overlay">
+                        <p>Landscape Shot</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="photography">
+                    <img src="../images/gallery/photography/gallery_photo_2.jpg" alt="Photography" class="gallery-img">
+                    <div class="overlay">
+                        <p>Nature Close-up</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="photography">
+                    <img src="../images/gallery/photography/gallery_photo_3.jpg" alt="Photography" class="gallery-img">
+                    <div class="overlay">
+                        <p>Moment</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="photography">
+                    <img src="../images/gallery/photography/gallery_photo_4.jpg" alt="Photography" class="gallery-img">
+                    <div class="overlay">
+                        <p>Urban Life</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="photography">
+                    <img src="../images/gallery/photography/gallery_photo_5.jpg" alt="Photography" class="gallery-img">
+                    <div class="overlay">
+                        <p>Portraiture</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="photography">
+                    <img src="../images/gallery/photography/gallery_photo_6.jpg" alt="Photography" class="gallery-img">
+                    <div class="overlay">
+                        <p>Vibes</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="photography">
+                    <img src="../images/gallery/photography/gallery_photo_7.jpg" alt="Photography" class="gallery-img">
+                    <div class="overlay">
+                        <p>Perspective</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="photography">
+                    <img src="../images/gallery/photography/gallery_photo_8.jpg" alt="Photography" class="gallery-img">
+                    <div class="overlay">
+                        <p>Focus</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="photography">
+                    <img src="../images/gallery/photography/gallery_photo_9.jpg" alt="Photography" class="gallery-img">
+                    <div class="overlay">
+                        <p>Light & Shadow</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="photography">
+                    <img src="../images/gallery/photography/gallery_photo_10.jpg" alt="Photography" class="gallery-img">
+                    <div class="overlay">
+                        <p>Golden Hour</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="photography">
+                    <img src="../images/gallery/photography/gallery_photo_11.jpg" alt="Photography" class="gallery-img">
+                    <div class="overlay">
+                        <p>Wildlife</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="photography">
+                    <img src="../images/gallery/photography/gallery_photo_12.jpg" alt="Photography" class="gallery-img">
+                    <div class="overlay">
+                        <p>Macro Shot</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="photography">
+                    <img src="../images/gallery/photography/gallery_photo_13.jpg" alt="Photography" class="gallery-img">
+                    <div class="overlay">
+                        <p>Details</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="photography">
+                    <img src="../images/gallery/photography/gallery_photo_14.jpg" alt="Photography" class="gallery-img">
+                    <div class="overlay">
+                        <p>Night Sky</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="photography">
+                    <img src="../images/gallery/photography/gallery_photo_15.jpg" alt="Photography" class="gallery-img">
+                    <div class="overlay">
+                        <p>Scenery</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="photography">
+                    <img src="../images/gallery/photography/gallery_photo_66.png" alt="Photography" class="gallery-img">
+                    <div class="overlay">
+                        <p>Edit</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <!-- Brand & Contact -->
+                <div class="footer-col">
+                    <div class="logo footer-logo">
+                        <a href="../index.html">
+                            <img src="../logo/YatraArts_logo.png" alt="YatraArts Logo">
+                            YatraArts
+                        </a>
+                    </div>
+                    <ul class="contact-list">
+                        <li><i class="ri-map-pin-line"></i> Infomax College, Pokhara</li>
+                        <li><i class="ri-mail-line"></i> info@yatraarts.np</li>
+                        <li><i class="ri-phone-line"></i> +977 980-123-4567</li>
+                    </ul>
+                </div>
+
+                <!-- Navigation (Centered) -->
+                <div class="footer-col footer-links">
+                    <h4>Explore</h4>
+                    <ul class="links-grid">
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="activities.html">Activities</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="team.html">Team</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="testimonials.html">Testimonials</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <!-- Newsletter & Social -->
+                <div class="footer-col newsletter-col">
+                    <h4>Stay Connected</h4>
+                    <p>Join our art & adventure community.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Email address" required>
+                        <button type="submit" class="btn-icon"><i class="ri-arrow-right-line"></i></button>
+                    </form>
+                    <div class="social-links mt-3">
+                        <a href="#"><i class="ri-facebook-fill"></i></a>
+                        <a href="#"><i class="ri-instagram-line"></i></a>
+                        <a href="#"><i class="ri-twitter-x-line"></i></a>
+                        <a href="#"><i class="ri-youtube-line"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year"></span> YatraArts. All rights reserved. | <a href="#">Privacy
+                        Policy</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <style>
+        .page-header {
+            background: linear-gradient(135deg,
+                    #2d1b69 0%,
+                    #4a148c 25%,
+                    #6a1b9a 50%,
+                    #8e24aa 75%,
+                    #9c27b0 100%);
+            padding: 120px 0 60px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .page-header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background:
+                radial-gradient(circle at 30% 20%, rgba(186, 104, 200, 0.15) 0%, transparent 50%),
+                radial-gradient(circle at 70% 80%, rgba(156, 39, 176, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 50% 50%, rgba(255, 255, 255, 0.05) 0%, transparent 60%);
+            pointer-events: none;
+        }
+
+        .page-header::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(180deg, rgba(0, 0, 0, 0.05) 0%, rgba(0, 0, 0, 0.15) 100%);
+            pointer-events: none;
+        }
+
+        .page-header h1,
+        .page-header .lead {
+            position: relative;
+            z-index: 1;
+            text-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+        }
+
+        .gallery-filters {
+            margin-bottom: 40px;
+        }
+
+        .filter-btn {
+            background: transparent;
+            border: 1px solid var(--text-secondary);
+            color: var(--text-secondary);
+            padding: 8px 20px;
+            border-radius: 20px;
+            margin: 0 5px;
+            cursor: pointer;
+            transition: var(--transition-fast);
+        }
+
+        .filter-btn.active,
+        .filter-btn:hover {
+            background: var(--accent-orange);
+            color: white;
+            border-color: var(--accent-orange);
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .gallery-item {
+            position: relative;
+            height: 250px;
+            border-radius: var(--radius-md);
+            overflow: hidden;
+            cursor: pointer;
+        }
+
+        .gallery-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+            display: block;
+            /* Removes bottom space */
+        }
+
+        .gallery-item:hover .gallery-img {
+            transform: scale(1.1);
+        }
+
+        .overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            padding: 20px;
+            background: linear-gradient(to top, rgba(0, 0, 0, 0.8), transparent);
+            color: white;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .gallery-item:hover .overlay {
+            opacity: 1;
+        }
+    </style>
+</body>
+
+</html>
